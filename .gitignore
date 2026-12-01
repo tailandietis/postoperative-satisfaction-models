@@ -1,0 +1,11 @@
+*.xlsx
+*.xls
+*.xlsm
+*.zip
+*.env
+.venv/
+.model_deps/
+__pycache__/
+.ipynb_checkpoints/
+data/
+predictions*.csv
